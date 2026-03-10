@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "devops-brain": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/devops-brain-mcp/server.py"],
+      "env": {
+        "ANTHROPIC_API_KEY": "sk-ant-YOUR_KEY_HERE",
+        "NOTION_TOKEN": "secret_YOUR_TOKEN_HERE",
+        "NOTION_TASKS_DB_ID": "YOUR_TASKS_DB_ID",
+        "NOTION_DEPLOYMENTS_DB_ID": "YOUR_DEPLOYMENTS_DB_ID",
+        "NOTION_INCIDENTS_DB_ID": "YOUR_INCIDENTS_DB_ID",
+        "NOTION_DIGEST_DB_ID": "YOUR_DIGEST_DB_ID"
+      }
+    }
+  }
+}
